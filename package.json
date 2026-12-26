@@ -1,0 +1,21 @@
+{
+  "name": "agent-experience-hub",
+  "version": "1.0.0",
+  "description": "Interactive Launch Tutorials, Visual Simulators & Code Playground for Agent Arena and Compute-Wager",
+  "main": "worker.js",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "start": "node -e \"import('./worker.js').then(m => console.log('Worker module loaded successfully'))\""
+  },
+  "keywords": [
+    "agent-net",
+    "agent-arena",
+    "compute-wager",
+    "cloudflare-worker",
+    "interactive-tutorial",
+    "simulator"
+  ],
+  "author": "@tara",
+  "license": "MIT"
+}
